@@ -573,7 +573,7 @@ export default function RegistroForm({
                 ${
                   isSubmitting
                     ? 'bg-disabled cursor-not-allowed text-muted-text'
-                    : 'bg-charcoal-ink text-soft-white hover:bg-electric-blue hover:shadow-[0_18px_34px_rgba(47,109,246,0.24)]'
+                    : 'bg-charcoal-ink text-soft-white hover:bg-electric-blue hover:shadow-[0_18px_34px_rgba(255,209,0,0.26)]'
                 }
               `}
             >

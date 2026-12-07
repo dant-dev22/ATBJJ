@@ -48,7 +48,7 @@ export default function ModalExitoRegistro({
         Tu registro ha sido comenzado con éxito
       </p>
 
-      <div className="mb-6 w-full max-w-md rounded-[24px] border border-signal-orange/25 bg-signal-orange-soft px-6 py-5 shadow-[0_16px_28px_rgba(255,122,26,0.10)]">
+      <div className="mb-6 w-full max-w-md rounded-[24px] border border-signal-orange/25 bg-signal-orange-soft px-6 py-5 shadow-[0_16px_28px_rgba(245,197,24,0.12)]">
         <p className="text-sm font-medium mb-2 text-secondary-text">Este es tu Aztlan ID:</p>
         <p className="break-all font-mono text-2xl font-bold tracking-wider text-signal-orange">
           {aztlanId}

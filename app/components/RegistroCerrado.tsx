@@ -16,7 +16,7 @@ export default function RegistroCerrado({ variant = 'home' }: RegistroCerradoPro
     >
       <div className="max-w-2xl mx-auto">
         <div className="surface-panel overflow-hidden p-6 text-center sm:p-10">
-          <div className="mb-6 inline-flex h-14 w-14 items-center justify-center rounded-full bg-signal-orange-soft text-signal-orange shadow-[0_10px_20px_rgba(255,122,26,0.16)]" aria-hidden>
+          <div className="mb-6 inline-flex h-14 w-14 items-center justify-center rounded-full bg-signal-orange-soft text-signal-orange shadow-[0_10px_20px_rgba(245,197,24,0.18)]" aria-hidden>
             <svg className="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
               <path
                 strokeLinecap="round"

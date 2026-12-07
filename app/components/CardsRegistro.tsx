@@ -52,7 +52,7 @@ export default function CardsRegistro({ onSelectCard, onVolver }: CardsRegistroP
               className={`
                 surface-panel relative h-full min-h-[220px] border px-7 py-8
                 transition-all duration-300 ease-in-out hover:-translate-y-1 hover:shadow-[0_24px_58px_rgba(11,18,32,0.16)]
-                ${hoveredCard === card.id ? 'border-steel-gray/30 shadow-[0_22px_48px_rgba(47,109,246,0.16)]' : 'border-primary-text/8'}
+                ${hoveredCard === card.id ? 'border-steel-gray/30 shadow-[0_22px_48px_rgba(255,209,0,0.18)]' : 'border-primary-text/8'}
               `}
             >
               <div className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-steel-gray via-white to-signal-orange" aria-hidden />

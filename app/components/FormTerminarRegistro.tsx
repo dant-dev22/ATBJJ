@@ -285,7 +285,7 @@ export default function FormTerminarRegistro({ onClose, aztlanIdPrellenado }: Fo
           w-full rounded-2xl py-4 text-base font-semibold transition-all duration-300
           flex items-center justify-center gap-2
           ${canSubmit
-            ? 'bg-signal-orange text-soft-white shadow-[0_16px_28px_rgba(255,122,26,0.25)] hover:bg-[#ef6d12] hover:shadow-[0_20px_34px_rgba(255,122,26,0.32)]'
+            ? 'bg-signal-orange text-soft-white shadow-[0_16px_28px_rgba(245,197,24,0.28)] hover:bg-[#e0ac0f] hover:shadow-[0_20px_34px_rgba(245,197,24,0.34)]'
             : 'bg-disabled text-muted-text cursor-not-allowed'
           }
           ${enviando ? 'opacity-70 cursor-wait' : ''}

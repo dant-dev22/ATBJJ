@@ -8,22 +8,25 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        'soft-black': '#05070B',
-        'charcoal-ink': '#0F1720',
-        'graphite': '#1D2735',
-        'soft-white': '#F6F8FB',
+        // Neutros (escala de grises, alineados al flyer en B&N)
+        'soft-black': '#0A0A0A',
+        'charcoal-ink': '#111111',
+        'graphite': '#1A1A1A',
+        'soft-white': '#FAFAFA',
         'warm-white': '#FFFFFF',
-        'light-ash': '#E7ECF3',
-        'primary-text': '#0B1220',
-        'secondary-text': '#4F5B6E',
-        'muted-text': '#7A8699',
-        'disabled': '#BBC4D3',
-        'steel-gray': '#2F6DF6',
-        'silver-fog': '#CFD7E4',
-        'signal-orange': '#FF7A1A',
-        'signal-orange-soft': '#FFF0E5',
-        'electric-blue': '#1E56D9',
-        'blue-mist': '#EAF1FF',
+        'light-ash': '#E5E5E5',
+        'primary-text': '#0A0A0A',
+        'secondary-text': '#666666',
+        'muted-text': '#999999',
+        'disabled': '#CCCCCC',
+        'silver-fog': '#D4D4D4',
+        // Acentos (paleta del flyer: amarillo brillante + dorado)
+        'steel-gray': '#FFD100',        // amarillo primario (franja del flyer)
+        'signal-orange': '#F5C518',     // dorado secundario
+        'signal-orange-soft': '#FFF8E1',// amarillo muy claro (fondos)
+        'electric-blue': '#E6B800',     // dorado oscuro (hover)
+        'blue-mist': '#FFFBEB',         // tinte amarillo claro
+        // Estados semánticos
         'success-green': '#0F8A5F',
         'success-green-hover': '#127A56',
       },

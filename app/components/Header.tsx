@@ -31,7 +31,7 @@ export default function Header({
 
   return (
     <header className="relative overflow-hidden border-b border-white/10 bg-charcoal-ink text-soft-white">
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(47,109,246,0.22),transparent_32%),radial-gradient(circle_at_top_right,rgba(255,122,26,0.18),transparent_26%)]" aria-hidden />
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(255,209,0,0.22),transparent_32%),radial-gradient(circle_at_top_right,rgba(245,197,24,0.18),transparent_26%)]" aria-hidden />
       <div
         className={`relative max-w-7xl mx-auto flex items-center gap-4 px-4 py-6 sm:px-6 lg:px-8 ${
           hasRightSlot ? 'justify-between' : centered ? 'justify-center' : 'justify-start'
